@@ -45,7 +45,7 @@ const Hero: React.FC = () => {
             {/* Download on Play Store */}
             <GradientButton
               to="https://play.google.com/store/apps/details?id=com.kaambazar.com"
-              text="Install Now"
+              text="Download Now"
               icon={<IoLogoGooglePlaystore className="w-5 h-5" />}
               iconPosition="left"
               size="md"
